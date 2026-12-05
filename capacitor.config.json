@@ -1,0 +1,6 @@
+{
+  "appId": "com.monier.aquaculture",
+  "appName": "Monier Aquaculture",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
